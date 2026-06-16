@@ -12,6 +12,102 @@ body {
     line-height: 1.6;
 }
 
+/* Navbar Styles */
+.navbar {
+    background: #3f72af;
+    padding: 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ffd60a;
+}
+
+.nav-links a.active {
+    color: #ffd60a;
+    border-bottom: 2px solid #ffd60a;
+    padding-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 0.9rem;
+    }
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #3f72af 0%, #2e5090 100%);
+    padding: 100px 30px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    letter-spacing: -0.02em;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #e8f0f7;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+}
+
 .container{
     max-width: 960px;
     margin: 40px auto;
@@ -125,6 +221,156 @@ button:hover {
     .postImage {
         min-height: 230px;
     }
+}
+
+/* About Page Styles */
+.about-content h2 {
+    margin-top: 26px;
+    margin-bottom: 14px;
+    font-size: 1.6rem;
+    color: #12233a;
+}
+
+.about-content p {
+    text-align: left;
+    color: #4d5a68;
+    margin-bottom: 18px;
+}
+
+.skills-list {
+    list-style: none;
+    columns: 2;
+    column-gap: 30px;
+    margin: 20px 0;
+}
+
+.skills-list li {
+    color: #4d5a68;
+    margin-bottom: 12px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.skills-list li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #ee6c4d;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Features Grid */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.feature-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(34, 48, 63, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(34, 48, 63, 0.15);
+}
+
+.feature-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #12233a;
+}
+
+.feature-card p {
+    color: #4d5a68;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Services Grid */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin: 50px 0;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 30px;
+}
+
+.service-card {
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(34, 48, 63, 0.08);
+    border-left: 4px solid #3f72af;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(34, 48, 63, 0.15);
+    border-left-color: #ee6c4d;
+}
+
+.service-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #12233a;
+}
+
+.service-card p {
+    color: #4d5a68;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* Contact Form Styles */
+.contact-form {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #22303f;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 12px 15px;
+    border: 1px solid #d0d6dd;
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #3f72af;
+    box-shadow: 0 0 5px rgba(63, 114, 175, 0.3);
+}
+
+.contact-form button {
+    width: 100%;
 }
 
 /* # symbol for ID selectors
