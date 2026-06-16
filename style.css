@@ -1,0 +1,132 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #22303f;
+    line-height: 1.6;
+}
+
+.container{
+    max-width: 960px;
+    margin: 40px auto;
+    padding: 30px 30px 20px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 18px 50px rgba(34, 48, 63, 0.12);
+    text-align: center;
+}
+
+.container h1 {
+    font-size: 2.4rem;
+    margin-bottom: 14px;
+    letter-spacing: -0.04em;
+}
+
+.container p {
+    color: #5d6d7c;
+    max-width: 760px;
+    margin: 0 auto 22px;
+    font-size: 1rem;
+}
+
+button {
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 12px 26px;
+}
+
+.primary-button {
+    background: #3f72af;
+    color: #ffffff;
+}
+
+.secondary-button {
+    background: #ee6c4d;
+    color: #ffffff;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+.postCard{
+    max-width: 1000px;
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-wrap: wrap;
+    background: #ffffff;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 22px 60px rgba(34, 48, 63, 0.14);
+}
+
+.postContent {
+    flex: 1 1 380px;
+    padding: 36px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.postMeta {
+    color: #8e9ca5;
+    font-size: 0.9rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.postContent h2 {
+    margin-bottom: 18px;
+    font-size: 2rem;
+    line-height: 1.1;
+    color: #12233a;
+}
+
+.postContent p {
+    margin-bottom: 26px;
+    color: #4d5a68;
+    font-size: 1.03rem;
+    max-width: 620px;
+}
+
+.postImage {
+    flex: 1 1 280px;
+    min-height: 320px;
+    position: relative;
+}
+
+.postImage img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 840px) {
+    .postCard {
+        flex-direction: column;
+    }
+
+    .postImage {
+        min-height: 230px;
+    }
+}
+
+/* # symbol for ID selectors
+. for class selectors
+*universal selector */
